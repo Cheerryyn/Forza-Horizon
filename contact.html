@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты - Forza Horizon</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="pages.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <h1>FORZA HORIZON</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="cars.html">Автомобили</a></li>
+                    <li><a href="gallery.html">Галерея</a></li>
+                    <li><a href="news.html">Новости</a></li>
+                    <li><a href="contact.html" class="active">Контакты</a></li>
+                </ul>
+                <div class="burger-menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    <div class="page-header">
+        <div class="header-content">
+            <h1>Свяжись с нами</h1>
+            <p>У тебя есть вопрос? Мы здесь, чтобы помочь</p>
+        </div>
+    </div>
+
+
+    <section class="contact-section">
+        <div class="contact-container">
+            <div class="contact-grid">
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <img src="https://cdn-icons-png.flaticon.com/512/88/88042.png" alt="Email" class="contact-item-icon">
+                        <h3>Email</h3>
+                        <p>support@forzahorizon.com</p>
+                        <p style="font-size: 0.9rem; color: #888; margin-top: 0.5rem;">Мы ответим в течение 24 часов</p>
+                    </div>
+
+                    <div class="contact-item">
+                        <img src="https://cdn-icons-png.flaticon.com/512/597/597359.png" alt="Телефон" class="contact-item-icon">
+                        <h3>Телефон</h3>
+                        <p>+1 (800) FORZA-HZ</p>
+                        <p style="font-size: 0.9rem; color: #888; margin-top: 0.5rem;">Пн-Пт, 9:00-18:00 (UTC)</p>
+                    </div>
+
+                    <div class="contact-item">
+                        <img src="https://cdn-icons-png.flaticon.com/512/8532/8532862.png" alt="Адрес" class="contact-item-icon">
+                        <h3>Адрес</h3>
+                        <p>Turn 10 Studios</p>
+                        <p>Редмонд, Вашингтон, США</p>
+                    </div>
+
+                    <div class="contact-item">
+                        <img src="https://img.icons8.com/color/1200/discord-logo.jpg" alt="Discord" class="contact-item-icon">
+                        <h3>Discord</h3>
+                        <p>Присоединяйся к нашему сообществу</p>
+                        <p style="font-size: 0.9rem; color: #888; margin-top: 0.5rem;">discord.gg/forzahorizon</p>
+                    </div>
+                </div>
+
+
+                <div class="contact-form">
+                    <h3 style="color: var(--primary-color); margin-bottom: 1.5rem; font-size: 1.3rem;">Отправить сообщение</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Имя</label>
+                            <input type="text" id="name" name="name" placeholder="Твоё имя" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="Твоя почта" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Тема</label>
+                            <input type="text" id="subject" name="subject" placeholder="О чём это сообщение?" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Сообщение</label>
+                            <textarea id="message" name="message" placeholder="Напиши своё сообщение..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="form-submit">Отправить</button>
+                    </form>
+                    <div id="formMessage" style="margin-top: 1rem; text-align: center; display: none;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section style="padding: 5rem 0; background: linear-gradient(135deg, rgba(255, 140, 0, 0.05) 0%, rgba(255, 165, 0, 0.05) 100%);">
+        <div class="container">
+            <h2 style="text-align: center; font-size: 2.5rem; margin-bottom: 3rem; color: var(--primary-color);">Наша команда</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem;">
+
+                <div style="background: rgba(21, 21, 26, 0.6); border: 1px solid rgba(255, 140, 0, 0.2); border-radius: 15px; overflow: hidden; transition: all 0.3s ease; cursor: pointer;" onmouseover="this.style.transform='translateY(-10px)'; this.style.boxShadow='0 20px 40px rgba(255, 140, 0, 0.2)'"
+                    onmouseout="this.style.transform='none'; this.style.boxShadow='none'">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop" alt="Член команды" style="width: 100%; height: 300px; object-fit: cover;">
+                    <div style="padding: 1.5rem;">
+                        <h3 style="color: var(--primary-color); margin-bottom: 0.5rem;">Разработчик</h3>
+                        <p style="margin-bottom: 1rem; color: rgba(232, 238, 245, 0.8);">Создание потрясающих игровых механик и реальности</p>
+                        <div style="display: flex; gap: 1rem;">
+                            <a href="#" style="color: var(--primary-color); text-decoration: none; font-size: 0.9rem;">LinkedIn</a>
+                            <a href="#" style="color: var(--primary-color); text-decoration: none; font-size: 0.9rem;">Twitter</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="background: rgba(21, 21, 26, 0.6); border: 1px solid rgba(255, 140, 0, 0.2); border-radius: 15px; overflow: hidden; transition: all 0.3s ease; cursor: pointer;" onmouseover="this.style.transform='translateY(-10px)'; this.style.boxShadow='0 20px 40px rgba(255, 140, 0, 0.2)'"
+                    onmouseout="this.style.transform='none'; this.style.boxShadow='none'">
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=400&fit=crop" alt="Член команды" style="width: 100%; height: 300px; object-fit: cover;">
+                    <div style="padding: 1.5rem;">
+                        <h3 style="color: var(--primary-color); margin-bottom: 0.5rem;">Дизайнер</h3>
+                        <p style="margin-bottom: 1rem; color: rgba(232, 238, 245, 0.8);">Визуальный дизайн и создание уникальных миров</p>
+                        <div style="display: flex; gap: 1rem;">
+                            <a href="#" style="color: var(--primary-color); text-decoration: none; font-size: 0.9rem;">LinkedIn</a>
+                            <a href="#" style="color: var(--primary-color); text-decoration: none; font-size: 0.9rem;">Twitter</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="background: rgba(21, 21, 26, 0.6); border: 1px solid rgba(255, 140, 0, 0.2); border-radius: 15px; overflow: hidden; transition: all 0.3s ease; cursor: pointer;" onmouseover="this.style.transform='translateY(-10px)'; this.style.boxShadow='0 20px 40px rgba(255, 140, 0, 0.2)'"
+                    onmouseout="this.style.transform='none'; this.style.boxShadow='none'">
+                    <img src="https://static2.banki.ru/ugc/a5/af/eb/imageGcNlej.jpg" alt="Член команды" style="width: 100%; height: 300px; object-fit: cover;">
+                    <div style="padding: 1.5rem;">
+                        <h3 style="color: var(--primary-color); margin-bottom: 0.5rem;">Менеджер проекта</h3>
+                        <p style="margin-bottom: 1rem; color: rgba(232, 238, 245, 0.8);">Координация и реализация амбициозных проектов</p>
+                        <div style="display: flex; gap: 1rem;">
+                            <a href="#" style="color: var(--primary-color); text-decoration: none; font-size: 0.9rem;">LinkedIn</a>
+                            <a href="#" style="color: var(--primary-color); text-decoration: none; font-size: 0.9rem;">Twitter</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="background: rgba(21, 21, 26, 0.6); border: 1px solid rgba(255, 140, 0, 0.2); border-radius: 15px; overflow: hidden; transition: all 0.3s ease; cursor: pointer;" onmouseover="this.style.transform='translateY(-10px)'; this.style.boxShadow='0 20px 40px rgba(255, 140, 0, 0.2)'"
+                    onmouseout="this.style.transform='none'; this.style.boxShadow='none'">
+                    <img src="https://exclusive.kz/wp-content/uploads/2025/09/img_7987.webp" alt="Член команды" style="width: 100%; height: 300px; object-fit: cover;">
+                    <div style="padding: 1.5rem;">
+                        <h3 style="color: var(--primary-color); margin-bottom: 0.5rem;">Звуковой дизайнер</h3>
+                        <p style="margin-bottom: 1rem; color: rgba(232, 238, 245, 0.8);">Музыка и звуковые эффекты для погружения</p>
+                        <div style="display: flex; gap: 1rem;">
+                            <a href="#" style="color: var(--primary-color); text-decoration: none; font-size: 0.9rem;">LinkedIn</a>
+                            <a href="#" style="color: var(--primary-color); text-decoration: none; font-size: 0.9rem;">Twitter</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <section style="padding: 5rem 0; background: rgba(21, 21, 26, 0.4);">
+        <div class="container">
+            <h2 style="text-align: center; font-size: 2.5rem; margin-bottom: 3rem; color: var(--primary-color);">Часто задаваемые вопросы</h2>
+
+            <div style="max-width: 800px; margin: 0 auto;">
+                <div style="background: rgba(94, 123, 159, 0.05); border: 1px solid rgba(94, 123, 159, 0.15); border-radius: 10px; padding: 2rem; margin-bottom: 1.5rem;">
+                    <h3 style="color: var(--accent-color); margin-bottom: 1rem;">Нужна ли подписка Xbox Game Pass для игры?</h3>
+                    <p>Forza Horizon доступна в Xbox Game Pass для облегчения доступа, но ты также можешь купить игру отдельно на Steam или в Microsoft Store.</p>
+                </div>
+
+                <div style="background: rgba(94, 123, 159, 0.05); border: 1px solid rgba(94, 123, 159, 0.15); border-radius: 10px; padding: 2rem; margin-bottom: 1.5rem;">
+                    <h3 style="color: var(--accent-color); margin-bottom: 1rem;">Поддерживается ли кросс-платформенная игра?</h3>
+                    <p>Да! Ты можешь играть с друзьями на Xbox, ПК и облачных сервисах одновременно в мультиплеере.</p>
+                </div>
+
+                <div style="background: rgba(94, 123, 159, 0.05); border: 1px solid rgba(94, 123, 159, 0.15); border-radius: 10px; padding: 2rem; margin-bottom: 1.5rem;">
+                    <h3 style="color: var(--accent-color); margin-bottom: 1rem;">Какие системы поддерживаются?</h3>
+                    <p>Forza Horizon работает на Xbox Series X|S, Xbox One, ПК (Windows 10/11) и облачных сервисах Xbox Cloud Gaming.</p>
+                </div>
+
+                <div style="background: rgba(94, 123, 159, 0.05); border: 1px solid rgba(94, 123, 159, 0.15); border-radius: 10px; padding: 2rem; margin-bottom: 1.5rem;">
+                    <h3 style="color: var(--accent-color); margin-bottom: 1rem;">Как создать отчёт о баге?</h3>
+                    <p>Заполни форму обратной связи в игре или отправь нам письмо на support@forzahorizon.com с подробным описанием проблемы.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Forza Horizon. Все права защищены.</p>
+            <div class="social-links">
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+                <a href="#">Instagram</a>
+                <a href="#">YouTube</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const formMessage = document.getElementById('formMessage');
+            const name = document.getElementById('name').value;
+
+            formMessage.style.display = 'block';
+            formMessage.innerHTML = '<span style="color: var(--primary-color);">✓ Спасибо, ' + name + '! Мы получили твоё сообщение и скоро свяжемся с тобой.</span>';
+            formMessage.style.animation = 'fadeIn 0.5s ease';
+
+            this.reset();
+
+            setTimeout(() => {
+                formMessage.style.display = 'none';
+            }, 5000);
+        });
+
+        document.addEventListener('DOMContentLoaded', function() {
+            const items = document.querySelectorAll('.contact-item');
+            items.forEach((item, index) => {
+                item.style.opacity = '0';
+                item.style.transform = 'translateX(-30px)';
+                item.style.transition = 'all 0.3s ease';
+                setTimeout(() => {
+                    item.style.opacity = '1';
+                    item.style.transform = 'translateX(0)';
+                }, index * 100);
+            });
+
+            const form = document.querySelector('.contact-form');
+            form.style.opacity = '0';
+            form.style.transform = 'translateX(30px)';
+            form.style.transition = 'all 0.3s ease';
+            setTimeout(() => {
+                form.style.opacity = '1';
+                form.style.transform = 'translateX(0)';
+            }, 200);
+        });
+
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes fadeIn {
+                from { opacity: 0; }
+                to { opacity: 1; }
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+</body>
+
+</html>

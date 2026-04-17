@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Автомобили - Forza Horizon</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="pages.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <h1>FORZA HORIZON</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="cars.html" class="active">Автомобили</a></li>
+                    <li><a href="gallery.html">Галерея</a></li>
+                    <li><a href="news.html">Новости</a></li>
+                    <li><a href="contact.html">Контакты</a></li>
+                </ul>
+                <div class="burger-menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    <div class="page-header">
+        <div class="header-content">
+            <h1>Легендарные Автомобили</h1>
+            <p>Выбирай из более чем 700 автомобилей всех времён</p>
+        </div>
+    </div>
+
+
+    <section class="filter-section">
+        <div class="container">
+            <div class="filter-controls">
+                <button class="filter-btn active" onclick="filterCars('all')">Все</button>
+                <button class="filter-btn" onclick="filterCars('sports')">Спортивные</button>
+                <button class="filter-btn" onclick="filterCars('luxury')">Люкс</button>
+                <button class="filter-btn" onclick="filterCars('classic')">Классические</button>
+                <button class="filter-btn" onclick="filterCars('suv')">Внедорожники</button>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="cars-section">
+        <div class="container">
+            <div class="cars-grid">
+
+                <div class="car-card" data-category="sports">
+                    <div class="car-image">
+                        <img src="https://static.wikia.nocookie.net/forzamotorsport/images/e/e8/FH5_Ferrari_488_GTB.png/revision/latest/scale-to-width/360?cb=20250710003258" alt="Ferrari 488 GTB">
+                    </div>
+                    <h3>Ferrari 488 GTB</h3>
+                    <p class="car-year">2015</p>
+                    <p class="car-desc">Легендарный суперкар с потрясающей скоростью и управлением</p>
+                    <div class="car-stats">
+                        <div class="stat">
+                            <span class="stat-label">Скорость</span>
+                            <div class="stat-bar">
+                                <div class="stat-fill" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Ускорение</span>
+                            <div class="stat-bar">
+                                <div class="stat-fill" style="width: 92%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="car-card" data-category="sports">
+                    <div class="car-image">
+                        <img src="https://static.wikia.nocookie.net/forzamotorsport/images/d/d8/FH5_Lamborghini_Huracan_LP_610-4.png/revision/latest/scale-to-width-down/1200?cb=20250716020712" alt="Lamborghini Huracán">
+                    </div>
+                    <h3>Lamborghini Huracán</h3>
+                    <p class="car-year">2014</p>
+                    <p class="car-desc">Экстремальный суперкар с бешеной динамикой</p>
+                    <div class="car-stats">
+                        <div class="stat">
+                            <span class="stat-label">Скорость</span>
+                            <div class="stat-bar">
+                                <div class="stat-fill" style="width: 98%"></div>
+                            </div>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Ускорение</span>
+                            <div class="stat-bar">
+                                <div class="stat-fill" style="width: 95%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="car-card" data-category="sports">
+                    <div class="car-image">
+                        <img src="https://static.wikia.nocookie.net/forzamotorsport/images/e/e4/FH5_Porsche_911_Turbo_S_2023.png/revision/latest?cb=20241107031950" alt="Porsche 911 Turbo">
+                    </div>
+                    <h3>Porsche 911 Turbo</h3>
+                    <p class="car-year">2016</p>
+                    <p class="car-desc">Классический спортсмен с мощным турбо</p>
+                    <div class="car-stats">
+                        <div class="stat">
+                            <span class="stat-label">Скорость</span>
+                            <div class="stat-bar">
+                                <div class="stat-fill" style="width: 93%"></div>
+                            </div>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Ускорение</span>
+                            <div class="stat-bar">
+                                <div class="stat-fill" style="width: 91%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="car-card" data-category="luxury">
+                    <div class="car-image">
+                        <img src="https://static.wikia.nocookie.net/forzamotorsport/images/8/8c/MOT_XB1_RR_Wraith.png/revision/latest?cb=20191102114204" alt="Rolls-Royce Phantom">
+                    </div>
+                    <h3>Rolls-Royce Phantom</h3>
+                    <p class="car-year">2017</p>
+                    <p class="car-desc">Легендарный люксовый лимузин королей</p>
+                    <div class="car-stats">
+                        <div class="stat">
+                            <span class="stat-label">Роскошь</span>
+                            <div class="stat-bar">
+                                <div class="stat-fill" style="width: 100%"></div>
+                            </div>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Комфорт</span>
+                            <div class="stat-bar">
+                                <div class="stat-fill" style="width: 98%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="car-card" data-category="luxury">
+                    <div class="car-image">
+                        <img src="https://static.wikia.nocookie.net/forzamotorsport/images/1/15/Hor_bmw_m4_14_he.png/revision/latest?cb=20190802152900" alt="BMW M760Li">
+                    </div>
+                    <h3>BMW M4</h3>
+                    <p class="car-year">2014</p>
+                    <p class="car-desc">Премиальный седан высочайшего класса</p>
+                    <div class="car-stats">
+                        <div class="stat">
+                            <span class="stat-label">Роскошь</span>
+                            <div class="stat-bar">
+                                <div class="stat-fill" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Комфорт</span>
+                            <div class="stat-bar">
+                                <div class="stat-fill" style="width: 94%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="car-card" data-category="classic">
+                    <div class="car-image">
+                        <img src="https://static.wikia.nocookie.net/forzamotorsport/images/4/4a/FH5_Jaguar_Lightweight_E-Type.png/revision/latest?cb=20250714221613" alt="Jaguar E-Type">
+                    </div>
+                    <h3>Jaguar E-Type</h3>
+                    <p class="car-year">1961</p>
+                    <p class="car-desc">Иконический классический спортсмен</p>
+                    <div class="car-stats">
+                        <div class="stat">
+                            <span class="stat-label">Красота</span>
+                            <div class="stat-bar">
+                                <div class="stat-fill" style="width: 100%"></div>
+                            </div>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">История</span>
+                            <div class="stat-bar">
+                                <div class="stat-fill" style="width: 98%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="car-card" data-category="classic">
+                    <div class="car-image">
+                        <img src="https://static.wikia.nocookie.net/forzamotorsport/images/f/fd/FH5_Ford_25_Mustang_RTR.png/revision/latest?cb=20241016034539" alt="Ford Mustang">
+                    </div>
+                    <h3>Ford Mustang</h3>
+                    <p class="car-year">2018</p>
+                    <p class="car-desc">Легенда американского автопрома</p>
+                    <div class="car-stats">
+                        <div class="stat">
+                            <span class="stat-label">Красота</span>
+                            <div class="stat-bar">
+                                <div class="stat-fill" style="width: 96%"></div>
+                            </div>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">История</span>
+                            <div class="stat-bar">
+                                <div class="stat-fill" style="width: 99%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="car-card" data-category="suv">
+                    <div class="car-image">
+                        <img src="https://static.wikia.nocookie.net/forzamotorsport/images/6/64/HOR_XB1_Hummer_H1_06.png/revision/latest?cb=20200117201832" alt="Hummer H1">
+                    </div>
+                    <h3>Hummer H1</h3>
+                    <p class="car-year">2006</p>
+                    <p class="car-desc">Монстр с мощностью военного внедорожника</p>
+                    <div class="car-stats">
+                        <div class="stat">
+                            <span class="stat-label">Мощь</span>
+                            <div class="stat-bar">
+                                <div class="stat-fill" style="width: 100%"></div>
+                            </div>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Проходимость</span>
+                            <div class="stat-bar">
+                                <div class="stat-fill" style="width: 98%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="car-card" data-category="suv">
+                    <div class="car-image">
+                        <img src="https://static.wikia.nocookie.net/forzamotorsport/images/2/25/FH5_Land_Rover_Range_Rover_Sport_SVR.png/revision/latest/scale-to-width-down/1200?cb=20250716054656" alt="Range Rover SVR">
+                    </div>
+                    <h3>Range Rover SVR</h3>
+                    <p class="car-year">2015</p>
+                    <p class="car-desc">Премиальный спортивный внедорожник</p>
+                    <div class="car-stats">
+                        <div class="stat">
+                            <span class="stat-label">Мощь</span>
+                            <div class="stat-bar">
+                                <div class="stat-fill" style="width: 94%"></div>
+                            </div>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Проходимость</span>
+                            <div class="stat-bar">
+                                <div class="stat-fill" style="width: 96%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Forza Horizon. Все права защищены.</p>
+            <div class="social-links">
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+                <a href="#">Instagram</a>
+                <a href="#">YouTube</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function filterCars(category) {
+            const cards = document.querySelectorAll('.car-card');
+            const buttons = document.querySelectorAll('.filter-btn');
+
+            buttons.forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+
+            cards.forEach(card => {
+                if (category === 'all' || card.dataset.category === category) {
+                    card.style.display = 'block';
+                    setTimeout(() => {
+                        card.style.opacity = '1';
+                        card.style.transform = 'scale(1)';
+                    }, 10);
+                } else {
+                    card.style.opacity = '0';
+                    card.style.transform = 'scale(0.8)';
+                    setTimeout(() => {
+                        card.style.display = 'none';
+                    }, 300);
+                }
+            });
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            const cards = document.querySelectorAll('.car-card');
+            cards.forEach((card, index) => {
+                card.style.opacity = '0';
+                card.style.transform = 'scale(0.8)';
+                card.style.transition = 'all 0.3s ease';
+                setTimeout(() => {
+                    card.style.opacity = '1';
+                    card.style.transform = 'scale(1)';
+                }, index * 50);
+            });
+        });
+    </script>
+</body>
+
+</html>

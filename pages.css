@@ -1,0 +1,482 @@
+.page-header {
+    background: linear-gradient(135deg, rgba(94, 123, 159, 0.5) 0%, rgba(121, 145, 181, 0.5) 100%);
+    padding: 5rem 2rem;
+    text-align: center;
+    margin-top: 60px;
+}
+
+.header-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: white;
+}
+
+.header-content p {
+    font-size: 1.2rem;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.filter-section {
+    padding: 2rem 0;
+    background: rgba(21, 21, 26, 0.4);
+    border-bottom: 1px solid rgba(94, 123, 159, 0.15);
+}
+
+.filter-controls {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    padding: 0.6rem 1.5rem;
+    border: 2px solid var(--primary-color);
+    background: transparent;
+    color: var(--primary-color);
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: var(--primary-color);
+    color: var(--text-dark);
+    transform: scale(1.05);
+}
+
+.cars-section {
+    padding: 3rem 0;
+}
+
+.cars-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.car-card {
+    background: linear-gradient(135deg, var(--bg-light) 0%, rgba(94, 123, 159, 0.03) 100%);
+    border: 1px solid rgba(94, 123, 159, 0.12);
+    border-radius: 10px;
+    padding: 2rem;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.car-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--accent-color);
+    box-shadow: 0 20px 40px rgba(94, 123, 159, 0.1);
+    background: linear-gradient(135deg, rgba(94, 123, 159, 0.06) 0%, rgba(121, 145, 181, 0.06) 100%);
+}
+
+.car-image {
+    width: 100%;
+    height: 120px;
+    text-align: center;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+    overflow: hidden;
+    background: linear-gradient(135deg, rgba(94, 123, 159, 0.05) 0%, rgba(121, 145, 181, 0.05) 100%);
+}
+
+.car-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: all 0.3s ease;
+}
+
+.car-image svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+    transition: all 0.3s ease;
+}
+
+.car-card:hover .car-image img,
+.car-card:hover .car-image svg {
+    transform: scale(1.1);
+    filter: brightness(1.2);
+}
+
+.car-card h3 {
+    font-size: 1.5rem;
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+}
+
+.car-year {
+    color: var(--accent-color);
+    font-weight: 600;
+    margin-bottom: 0.8rem;
+    font-size: 0.9rem;
+}
+
+.car-desc {
+    color: #aaa;
+    margin-bottom: 1.5rem;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.car-stats {
+    margin-top: 1.5rem;
+}
+
+.stat {
+    margin-bottom: 1rem;
+}
+
+.stat-label {
+    display: block;
+    color: var(--primary-color);
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 0.3rem;
+}
+
+.stat-bar {
+    height: 6px;
+    background: rgba(94, 123, 159, 0.15);
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.stat-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--primary-color) 0%, var(--accent-color) 100%);
+    transition: width 0.5s ease;
+}
+
+.gallery-section {
+    padding: 3rem 0;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.gallery-item {
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+    cursor: pointer;
+    aspect-ratio: 1;
+}
+
+.gallery-img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    background: linear-gradient(135deg, rgba(94, 123, 159, 0.08) 0%, rgba(121, 145, 181, 0.08) 100%);
+    border: 1px solid rgba(94, 123, 159, 0.15);
+    transition: all 0.3s ease;
+}
+
+.gallery-img {
+    object-fit: cover;
+}
+
+.gallery-item:hover .gallery-img {
+    transform: scale(1.1);
+    border-color: var(--primary-color);
+}
+
+.gallery-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.7);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: all 0.3s ease;
+    border-radius: 10px;
+}
+
+.gallery-item:hover .gallery-overlay {
+    opacity: 1;
+}
+
+.overlay-text {
+    text-align: center;
+    color: white;
+}
+
+.overlay-text h3 {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+}
+
+.news-section {
+    padding: 3rem 0;
+}
+
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.news-card {
+    background: linear-gradient(135deg, var(--bg-light) 0%, rgba(94, 123, 159, 0.03) 100%);
+    border: 1px solid rgba(94, 123, 159, 0.12);
+    border-radius: 10px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.news-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--accent-color);
+    box-shadow: 0 20px 40px rgba(94, 123, 159, 0.1);
+}
+
+.news-header {
+    padding: 2rem;
+    border-bottom: 1px solid rgba(94, 123, 159, 0.15);
+}
+
+.news-date {
+    color: var(--accent-color);
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.news-card h3 {
+    font-size: 1.3rem;
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+}
+
+.news-body {
+    padding: 2rem;
+}
+
+.news-body p {
+    color: #aaa;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+}
+
+.read-more {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.read-more:hover {
+    color: var(--accent-color);
+    transform: translateX(5px);
+}
+
+.contact-section {
+    padding: 3rem 0;
+}
+
+.contact-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    margin-bottom: 3rem;
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.contact-item {
+    background: rgba(94, 123, 159, 0.1);
+    border: 1px solid rgba(94, 123, 159, 0.15);
+    border-radius: 10px;
+    padding: 2rem;
+    transition: all 0.3s ease;
+}
+
+.contact-item:hover {
+    border-color: var(--primary-color);
+    box-shadow: 0 10px 20px rgba(94, 123, 159, 0.08);
+}
+
+.contact-item-icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 1rem auto;
+    display: block;
+    border-radius: 8px;
+}
+
+.contact-item-icon {
+    object-fit: cover;
+}
+
+.contact-item h3 {
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+}
+
+.contact-item p {
+    color: #aaa;
+    line-height: 1.6;
+}
+
+.contact-form {
+    background: rgba(94, 123, 159, 0.05);
+    border: 1px solid rgba(94, 123, 159, 0.15);
+    border-radius: 10px;
+    padding: 2rem;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    color: var(--primary-color);
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 0.8rem;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(94, 123, 159, 0.15);
+    border-radius: 5px;
+    color: var(--text-light);
+    font-family: inherit;
+    transition: all 0.3s ease;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #666;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    background: rgba(94, 123, 159, 0.08);
+    box-shadow: 0 0 10px rgba(94, 123, 159, 0.15);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.form-submit {
+    width: 100%;
+    padding: 1rem;
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--accent-color) 100%);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.form-submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(94, 123, 159, 0.15);
+}
+
+@media (max-width: 768px) {
+    .page-header {
+        margin-top: 50px;
+        padding: 3rem 1rem;
+    }
+    .header-content h1 {
+        font-size: 1.8rem;
+    }
+    .cars-grid,
+    .gallery-grid,
+    .news-grid {
+        grid-template-columns: 1fr;
+    }
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+    .filter-controls {
+        gap: 0.5rem;
+    }
+    .filter-btn {
+        padding: 0.5rem 1rem;
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .page-header {
+        margin-top: 45px;
+        padding: 2rem 1rem;
+    }
+    .header-content h1 {
+        font-size: 1.3rem;
+        margin-bottom: 0.5rem;
+    }
+    .header-content p {
+        font-size: 0.9rem;
+    }
+    .filter-controls {
+        gap: 0.3rem;
+        flex-wrap: wrap;
+    }
+    .filter-btn {
+        padding: 0.5rem 0.8rem;
+        font-size: 0.8rem;
+        border-radius: 20px;
+    }
+    .car-card,
+    .gallery-item,
+    .news-card {
+        padding: 1rem;
+        margin-bottom: 1rem;
+    }
+    .car-info h3 {
+        font-size: 1rem;
+    }
+    .car-info p {
+        font-size: 0.85rem;
+    }
+    .contact-form {
+        padding: 1.5rem 1rem;
+    }
+    .form-group label {
+        font-size: 0.9rem;
+    }
+    .form-group input,
+    .form-group textarea {
+        font-size: 1rem;
+        padding: 0.6rem;
+    }
+    .form-submit {
+        padding: 0.7rem 1.5rem;
+        font-size: 0.9rem;
+    }
+}

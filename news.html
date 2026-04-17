@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новости - Forza Horizon</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="pages.css">
+</head>
+
+<body>
+    <!-- Навигация -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <h1>FORZA HORIZON</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="cars.html">Автомобили</a></li>
+                    <li><a href="gallery.html">Галерея</a></li>
+                    <li><a href="news.html" class="active">Новости</a></li>
+                    <li><a href="contact.html">Контакты</a></li>
+                </ul>
+                <div class="burger-menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    <div class="page-header">
+        <div class="header-content">
+            <h1>Новости Forza Horizon</h1>
+            <p>Будь в курсе всех событий и обновлений</p>
+        </div>
+    </div>
+
+
+    <section class="news-section">
+        <div class="container">
+            <div class="news-grid">
+                <div class="news-card">
+                    <div class="news-header">
+                        <p class="news-date">15 апреля 2026</p>
+                        <h3>Запуск новой сезон</h3>
+                    </div>
+                    <div class="news-body">
+                        <p>Забирай 50+ новых автомобилей в чемпионате этого сезона! От классических суперкаров до новейших электромобилей.</p>
+                        <a href="#" class="read-more">Читать далее →</a>
+                    </div>
+                </div>
+
+                <div class="news-card">
+                    <div class="news-header">
+                        <p class="news-date">12 апреля 2026</p>
+                        <h3>Новая локация - Таиланд</h3>
+                    </div>
+                    <div class="news-body">
+                        <p>Исследуй потрясающие бангкокские улицы и горные трассы северного Таиланда. Полностью переработанная графика и 15+ новых трасс.</p>
+                        <a href="#" class="read-more">Читать далее →</a>
+                    </div>
+                </div>
+
+                <div class="news-card">
+                    <div class="news-header">
+                        <p class="news-date">8 апреля 2026</p>
+                        <h3>Кросс-платформенный мультиплеер</h3>
+                    </div>
+                    <div class="news-body">
+                        <p>Теперь играй с друзьями на Xbox, ПК и облаке! Кросс-платформенные гонки и командные битвы уже доступны.</p>
+                        <a href="#" class="read-more">Читать далее →</a>
+                    </div>
+                </div>
+
+                <div class="news-card">
+                    <div class="news-header">
+                        <p class="news-date">3 апреля 2026</p>
+                        <h3>Обновление системы тюнинга</h3>
+                    </div>
+                    <div class="news-body">
+                        <p>Более 200 новых опций тюнинга, улучшенный физический движок и реалистичная динамика автомобилей.</p>
+                        <a href="#" class="read-more">Читать далее →</a>
+                    </div>
+                </div>
+
+                <div class="news-card">
+                    <div class="news-header">
+                        <p class="news-date">28 марта 2026</p>
+                        <h3>Чемпионат Forza World</h3>
+                    </div>
+                    <div class="news-body">
+                        <p>Присоединяйся к глобальному турниру с призовым фондом $1,000,000! Раунды уже начались на всех континентах.</p>
+                        <a href="#" class="read-more">Читать далее →</a>
+                    </div>
+                </div>
+
+                <div class="news-card">
+                    <div class="news-header">
+                        <p class="news-date">22 марта 2026</p>
+                        <h3>Студия дизайна ливереи 2.0</h3>
+                    </div>
+                    <div class="news-body">
+                        <p>Полностью переработанный инструмент для создания кастомных ливерей с расширенными возможностями и фильтрами.</p>
+                        <a href="#" class="read-more">Читать далее →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="subscription">
+        <div class="container">
+            <h2>Подпишись на новости</h2>
+            <p>Получай уведомления о новых событиях прямо на свою почту</p>
+            <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-top: 2rem;">
+                <input type="email" placeholder="Твоя почта..." style="padding: 0.8rem 1.5rem; border: none; border-radius: 5px; width: 300px; max-width: 100%;">
+                <button class="btn-large">Подписаться</button>
+            </div>
+        </div>
+    </section>
+
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Forza Horizon. Все права защищены.</p>
+            <div class="social-links">
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+                <a href="#">Instagram</a>
+                <a href="#">YouTube</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const cards = document.querySelectorAll('.news-card');
+            cards.forEach((card, index) => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(30px)';
+                card.style.transition = 'all 0.3s ease';
+                setTimeout(() => {
+                    card.style.opacity = '1';
+                    card.style.transform = 'translateY(0)';
+                }, index * 100);
+            });
+        });
+    </script>
+</body>
+
+</html>
